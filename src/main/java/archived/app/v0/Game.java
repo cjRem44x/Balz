@@ -1,15 +1,14 @@
-package app.v0;
+package archived.app.v0;
 
 import java.awt.event.*;
 import javax.swing.Timer;
-import app.v0.*;
 
 public class Game {
     private Bar bar;
     private Window win;
 
     public static final int WIDTH = 800, HEIGHT = 600,
-                        BAR_WIDTH = 100, BAR_HEIGHT = 20, BAR_SPEED = 90,
+                        BAR_WIDTH = 100, BAR_HEIGHT = 20, BAR_SPEED = 5,
                         FPS = 120;
     public Game() {
         launch();
@@ -29,7 +28,7 @@ public class Game {
         win.winbg(0,0,0);
         win.size(WIDTH, HEIGHT);
         win.keyboard( new Keys(bar) );
-        win.build("Balz");
+        win.build("Balz v0.x (Original)");
     }
 
     public void loop() {

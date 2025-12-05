@@ -1,4 +1,4 @@
-package app.v0;
+package archived.app.v0;
 
 public class Bar {
     public int x, y, width, height,

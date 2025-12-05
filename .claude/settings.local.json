@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java:*)",
+      "Bash(javac:*)",
+      "Bash(timeout 5 java:*)",
+      "Bash(timeout 10 java:*)",
+      "Bash(chmod:*)",
+      "Bash(build.bat)",
+      "Bash(bash scripts/build.sh:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
