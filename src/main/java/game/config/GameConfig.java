@@ -21,7 +21,7 @@ public class GameConfig
     // Player Configuration
     public static final int PLAYER_WIDTH = 100;
     public static final int PLAYER_HEIGHT = 20;
-    public static final int PLAYER_SPEED = 5;
+    public static final int PLAYER_SPEED = 10;
     public static final int PLAYER_START_X = (WINDOW_WIDTH / 2) - (PLAYER_WIDTH / 2);
     public static final int PLAYER_START_Y = (int)(WINDOW_HEIGHT * 0.90) - (PLAYER_HEIGHT / 2);
 
