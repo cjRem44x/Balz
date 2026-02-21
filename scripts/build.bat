@@ -3,7 +3,7 @@ REM ###################################################################
 REM Balz Game Build Script (Windows)
 REM Author: CJ Remillard (cjRem44x on Github)
 REM
-REM Description: Compiles and runs the Balz game project on Windows
+REM Description: Compiles the Balz game project on Windows
 REM ###################################################################
 
 echo =========================================
@@ -55,16 +55,6 @@ if exist "%SRC%\test\java" (
         echo [WARNING] Test compilation failed, continuing...
     )
 )
-
-REM Run application
-echo.
-echo =========================================
-echo   Starting Game
-echo =========================================
-echo.
-
-cd "%BIN%"
-java main.java.Main
 
 REM Return to project root
 cd "%PROJ%"
