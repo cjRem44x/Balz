@@ -1,11 +1,11 @@
-# BALZ - NEON BREAKOUT
-A complete Breakout-style arcade game with a stunning **Game Boy Neon aesthetic** built with Java featuring a custom game engine architecture.
+# BALZ
+A complete arcade game with a stunning aesthetic built with Java featuring a custom game engine architecture.
 
 ## Overview
-Balz is a fully-featured 2D Breakout/Arkanoid clone with a retro-futuristic neon visual style. Break all the bricks with the bouncing ball while keeping it from falling off the bottom of the screen. Features smooth physics, collision detection, scoring, lives system, and game state management - all wrapped in vibrant neon colors on a black Game Boy-style screen.
+Balz is a fully-featured 2D clone with a retro-futuristic visual style. Break all the bricks with the bouncing ball while keeping it from falling off the bottom of the screen. Features smooth physics, collision detection, scoring, lives system, and game state management - all wrapped in vibrant colors on a black retro screen.
 
 ## Game Features
-- **🎨 ENHANCED NEON GAME BOY AESTHETIC** - Vibrant neon colors with multi-layer glowing effects
+- **🎨 ENHANCED AESTHETIC** - Vibrant neon colors with multi-layer glowing effects
 - **80 Glowing Bricks** (8 rows × 10 columns) in expanded neon palette
 - **Multi-Layer Glow Effects** on all game objects (outer glow, mid glow, core)
 - **Top-Light Highlights** on bricks and paddle for 3D depth effect

@@ -4,7 +4,7 @@
 # Balz Game Build Script
 # Author: CJ Remillard (cjRem44x on Github)
 #
-# Description: Compiles and runs the Balz game project
+# Description: Compiles the Balz game project
 #####################################################################
 
 echo "========================================="
@@ -36,7 +36,7 @@ java="$src/main/java"
 echo "[BUILD] Compiling game source files..."
 cd "$java" || exit
 
-javac24 -d "$bin" \
+javac -d "$bin" \
     game/config/*.java \
     game/entities/*.java \
     game/input/*.java \
@@ -57,22 +57,12 @@ if [ -d "$src/test/java" ]; then
     echo "[BUILD] Compiling test files..."
     java_test="$src/test/java"
     cd "$java_test" || exit
-    javac24 -d "$bin" *.java
+    javac -d "$bin" *.java
 
     if [ $? -ne 0 ]; then
         echo "[WARNING] Test compilation failed, continuing..."
     fi
 fi
-
-# Run application
-echo ""
-echo "========================================="
-echo "  Starting Game"
-echo "========================================="
-echo ""
-
-cd "$bin" || exit
-java24 main.java.Main "$args"
 
 # Return to project root
 cd "$proj" || exit
